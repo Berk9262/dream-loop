@@ -1,0 +1,11 @@
+{
+  "keep": [
+    {"id": "general-guidance", "kind": "heading", "value": "Guidance applicable to both workflows"},
+    {"id": "distinct-modes", "kind": "contains", "value": "Do not read both documents"},
+    {"id": "target-first", "kind": "ordered", "value": ["## The target image", "## Time budget"]}
+  ],
+  "improve": [
+    {"id": "evidence-section", "kind": "heading", "value": "Validation evidence"},
+    {"id": "record-evidence", "kind": "contains", "value": "reproducible validation evidence"}
+  ]
+}

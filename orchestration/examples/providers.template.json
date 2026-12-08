@@ -1,0 +1,16 @@
+{
+  "openai": {
+    "model": "REPLACE_WITH_EXACT_MODEL_ID",
+    "context_limit": 0,
+    "max_output_tokens": 8192,
+    "input_usd_per_million_upper": "REPLACE",
+    "output_usd_per_million_upper": "REPLACE"
+  },
+  "claude": {
+    "model": "REPLACE_WITH_EXACT_MODEL_ID",
+    "context_limit": 0,
+    "max_output_tokens": 8192,
+    "input_usd_per_million_upper": "REPLACE",
+    "output_usd_per_million_upper": "REPLACE"
+  }
+}

@@ -1,0 +1,23 @@
+name: Dream Loop orchestration (offline)
+on:
+  pull_request:
+    paths:
+      - 'orchestration/**'
+      - '.github/workflows/dream-loop-orchestration.yml'
+      - 'scripts/**'
+      - 'SKILL.md'
+      - 'references/**'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  tests:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+      - run: python3 -m unittest discover -s orchestration/tests -v
+      - run: python3 -m orchestration run --cases orchestration/examples/evidence-cases.json
+      - run: node --test scripts/fal-batch.test.mjs
