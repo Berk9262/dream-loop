@@ -1,0 +1,28 @@
+{
+  "providers": {
+    "openai": {
+      "mode": "api",
+      "model": "REPLACE_WITH_OPENAI_MODEL_ID",
+      "input_usd_per_million": null,
+      "output_usd_per_million": null,
+      "max_output_tokens": 4096
+    },
+    "anthropic": {
+      "mode": "api",
+      "model": "REPLACE_WITH_ANTHROPIC_MODEL_ID",
+      "input_usd_per_million": null,
+      "output_usd_per_million": null,
+      "max_output_tokens": 4096
+    }
+  },
+  "allowed_paths": ["scripts/fal-batch.mjs"],
+  "context_paths": ["scripts/fal-batch.mjs", "scripts/fal-batch.test.mjs"],
+  "checks": [
+    {
+      "id": "node-unit",
+      "image": "node:24",
+      "argv": ["node", "--test", "scripts/fal-batch.test.mjs"],
+      "timeout_seconds": 60
+    }
+  ]
+}

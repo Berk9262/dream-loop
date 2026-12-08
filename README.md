@@ -37,6 +37,10 @@ GPT-6 Astra on high effort in Codex:
 
 [Try the live demo](https://dream-loop-demo.anshu.dev)
 
+## Optional: Dual AI Python runner
+
+Run OpenAI and Anthropic in alternating builder/reviewer rounds with local checks and a shared project memory. See the [installation and free demo](dual_ai/README.md).
+
 ## Contributing
 
 I'd love to hear feedback, see results, and accept edits to the skill.
