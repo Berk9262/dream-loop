@@ -42,3 +42,9 @@ GPT-6 Astra on high effort in Codex:
 I'd love to hear feedback, see results, and accept edits to the skill.
 
 If you open a PR, please provide example results produced by the skill, to ensure the changes don't regress performance.
+
+## Optional: Claude Code ↔ ChatGPT image bridge
+
+For a semi-automatic, no-model-API workflow, use the [image bridge guide (DE)](ai_bridge/README.md)
+and the Claude Code project skill `/dream-loop-image-bridge`. The bridge does not change or
+start the existing Plus/Pro workflows.

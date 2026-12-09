@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "global": [
+    "Match the supplied visual reference and the art direction in the brief. If there is no reference, use the brief as the source of truth.",
+    "Use a clean silhouette, intentional use of color, and details readable at the intended in-game scale.",
+    "No captions, watermarks, borders, or artwork outside the requested canvas or cell.",
+    "For transparent assets use real alpha, not a drawn checkerboard, solid backdrop, or mockup."
+  ],
+  "kinds": {
+    "target": "Show an actual in-engine gameplay screenshot with the intended camera, framing and character scale. Avoid poster and cinematic composition.",
+    "sprite": "Show the entire subject with enough padding, consistent perspective, and no contact shadow unless requested.",
+    "sheet": "Use a uniform grid in row-major order. Match model, palette, scale, camera and baseline across frames unless the brief says otherwise. Do not mix multiple attacks on a single sheet. Leave unused cells fully transparent.",
+    "background": "Keep the play area readable. If a separate parallax layer is requested, keep the layer isolated.",
+    "effect": "Keep the action readable at small scale. Preserve generous padding for particles and impacts.",
+    "ui": "Make the icon readable at small scale and keep the silhouette distinct. Do not bake in text unless explicitly requested."
+  }
+}
